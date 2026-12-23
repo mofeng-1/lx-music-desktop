@@ -15,6 +15,14 @@ const router = createRouter({
       },
     },
     {
+      path: '/ai-recommend',
+      name: 'AIRecommend',
+      component: require('./views/AIRecommend/index.vue').default,
+      meta: {
+        name: 'AIRecommend',
+      },
+    },
+    {
       path: '/songList/list',
       name: 'SongList',
       component: require('./views/songList/List/index.vue').default,

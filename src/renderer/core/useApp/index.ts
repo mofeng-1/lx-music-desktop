@@ -15,9 +15,11 @@ import usePlayer from './usePlayer'
 import useSettingSync from './useSettingSync'
 import { useRouter } from '@common/utils/vueRouter'
 import handleListAutoUpdate from './listAutoUpdate'
+import { startAiHistoryRecorder } from '@renderer/core/aiHistory'
 
 
 export default () => {
+  startAiHistoryRecorder()
   // apiSource.value = appSetting['common.apiSource']
   proxy.enable = appSetting['network.proxy.enable']
   proxy.host = appSetting['network.proxy.host']
