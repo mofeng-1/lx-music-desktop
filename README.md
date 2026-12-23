@@ -1,3 +1,19 @@
+> ## 课程实践交付 · AI 智能歌曲推荐模块（AI-Rec）
+>
+> **杨凯杰（202426204017）｜第四阶段最终版本**
+>
+> 本 Fork 在 LX Music v2.12.7 基线上实现了 AI 智能推荐：本地听歌偏好提取、自然语言推荐、AI 听歌心得、原 Player 播放/收藏联动、超时与错误降级、隐私保护。包含 **114 个自动化测试（114 通过、0 失败）** 与显式标注的 **课堂离线演示模式**。
+>
+> - [第四阶段交付说明与快速验证](PHASE4_DELIVERY.md)
+> - [离线演示指南与真实 Electron 截图](docs/demo-guide.md)
+> - [AI 配置说明](docs/ai-config.md) ｜ [实现说明与设计对照](docs/ai-module.md)
+>
+> **现场演示**：在 Windows 源码目录双击 [`demo/start-demo.cmd`](demo/start-demo.cmd)，自动准备隔离示例数据并打开真实 LX Music 窗口；无需 API 密钥。演示模式使用内置示例库与本地合成音频，界面始终标注“本地演示模式 · 示例数据”，不冒充真实大模型或原曲。真实 AI 模式仍保留，需按配置说明填写自己的 HTTPS 接口与密钥。
+>
+> ![真实 Electron 演示：推荐结果](docs/images/demo-recommend-success.png)
+>
+> 以下为上游 LX Music 原始 README。
+
 <p align="center"><a href="https://github.com/lyswhut/lx-music-desktop"><img width="200" src="https://github.com/lyswhut/lx-music-desktop/blob/master/doc/images/icon.png" alt="lx-music logo"></a></p>
 
 <h1 align="center">LX Music 桌面版</h1>
